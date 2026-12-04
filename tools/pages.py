@@ -530,6 +530,18 @@ def about(lang):
             "crumbs": ["about"]}
 
 
+def source_field(lang):
+    """Keuzeveld "Hoe ken je NForce?": laat zien via welk kanaal een aanvraag komt
+    (doel 4 in NForce-OS). Niet verplicht. De waarde komt als regel in de mail
+    (zie assets/js/site.js) of, met FORM_ENDPOINT, als veld "bron"."""
+    options = "".join('<option>%s</option>' % o for o in t("ct_f_source_options", lang))
+    return ('<div class="field"><label for="cf-source">%s</label>'
+            '<select id="cf-source" name="bron" data-label="%s">'
+            '<option value="">%s</option>%s</select></div>'
+            % (t("ct_f_source", lang), t("ct_f_source", lang),
+               t("ct_f_source_none", lang), options))
+
+
 def contact(lang):
     if FORM_ENDPOINT:
         form_open = '<form class="card" action="%s" method="post">' % FORM_ENDPOINT
@@ -545,6 +557,7 @@ def contact(lang):
         '<div class="field"><label for="cf-mail">%s</label><input id="cf-mail" name="email" data-label="%s" type="email" required autocomplete="email"></div>'
         '<div class="field"><label for="cf-sport">%s</label><input id="cf-sport" name="sport" data-label="%s" type="text" required></div>'
         '<div class="field"><label for="cf-goal">%s</label><textarea id="cf-goal" name="bericht" data-label="%s" rows="5" required></textarea></div>'
+        '%s'
         '<button class="btn btn--primary btn--block" type="submit">%s</button>'
         '<p class="faint">%s</p>%s</form>'
         % (t("ct_form_h", lang),
@@ -552,6 +565,7 @@ def contact(lang):
            t("ct_f_email", lang), t("ct_f_email", lang),
            t("ct_f_sport", lang), t("ct_f_sport", lang),
            t("ct_f_goal", lang), t("ct_f_goal", lang),
+           source_field(lang),
            t("ct_f_send", lang), t("ct_f_note", lang), mail_note)
     )
     aside = (
