@@ -5,6 +5,10 @@
 }
 
 :{$PORT:8080} {
+	# Kaal domein (zonder www) gaat naar www, met hetzelfde pad (7 dec 2026).
+	@kaal host nforce-performance.nl
+	redir @kaal https://www.nforce-performance.nl{uri} permanent
+
 	root * /srv
 	encode gzip zstd
 	file_server
