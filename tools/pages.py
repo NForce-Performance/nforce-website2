@@ -604,6 +604,36 @@ def terms(lang):
             "crumbs": ["terms"]}
 
 
+KAMP_MAIL = "mailto:%s?subject=Aanmelding%%20off-season%%20kamp%%202027" % CONTACT_EMAIL
+
+
+def kamp(lang):
+    """Off-season kamp 2027 (Nick, 10 en 16 dec 2026). Niet in het hoofdmenu; de flyer-QR wijst naar /kamp/."""
+    blocks_html = '<div class="grid grid--2">%s</div>' % "".join(
+        '<article class="card"><span class="card__step">%s</span><h3>%s</h3><p class="num">%s</p><p>%s</p></article>'
+        % (step, h, when, p) for step, h, when, p in t("kp_blocks", lang))
+    practical = '<div class="table-wrap"><table><tbody>%s</tbody></table></div>' % "".join(
+        "<tr><th scope=\"row\">%s</th><td>%s</td></tr>" % row for row in t("kp_practical", lang))
+    contact = (
+        '<div class="card card--quiet"><h3>%s</h3><p>%s</p>'
+        '<p><a href="%s">%s</a> &middot; '
+        '<a class="num" href="tel:+31622680892">+31 6 22 68 08 92</a> &middot; '
+        '<a href="https://wa.me/31622680892" rel="noopener">WhatsApp</a></p></div>'
+        % (t("kp_signup_h", lang), t("kp_signup_p", lang), KAMP_MAIL, CONTACT_EMAIL))
+    content = (
+        page_hero(lang, "kamp", t("kp_eyebrow", lang), t("kp_h1", lang), t("kp_lede", lang),
+                  (btn(t("kp_cta", lang), KAMP_MAIL, "primary"),))
+        + section(head(t("kp_blocks_h", lang), lede=t("kp_blocks_lede", lang)) + blocks_html)
+        + section('<div class="split"><div>%s%s</div><div>%s<p>%s</p></div></div>' % (
+            head(t("kp_what_h", lang)), ticks(t("kp_what", lang)),
+            head(t("kp_safe_h", lang)), t("kp_safe_p", lang)), "panel")
+        + section(head(t("kp_practical_h", lang)) + practical, "tight")
+        + section('<div class="narrow">%s</div>' % contact)
+    )
+    return {"title": t("kp_title", lang), "description": t("kp_desc", lang), "content": content,
+            "crumbs": ["kamp"]}
+
+
 def notfound(lang):
     return (
         page_hero(lang, "home", "404", t("nf_title", lang), t("nf_lede", lang))
@@ -620,7 +650,7 @@ BUILDERS = {
     "home": home, "method": method, "coaching": coaching, "teams": teams, "testing": testing,
     "selftest": selftest, "handbooks": handbooks, "checkout": checkout,
     "pricing": pricing, "about": about, "contact": contact,
-    "privacy": privacy, "terms": terms,
+    "privacy": privacy, "terms": terms, "kamp": kamp,
 }
 
 

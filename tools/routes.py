@@ -24,11 +24,12 @@ SLUGS = {
     "contact":   {"nl": "contact",          "en": "contact",          "de": "kontakt"},
     "privacy":   {"nl": "privacy",          "en": "privacy",          "de": "datenschutz"},
     "terms":     {"nl": "voorwaarden",      "en": "terms",            "de": "agb"},
+    "kamp":      {"nl": "kamp",             "en": "camp",             "de": "camp"},
 }
 
 # volgorde in sitemap en build
 PAGES = ("home", "method", "teams", "coaching", "handbooks", "testing", "selftest",
-         "pricing", "about", "contact", "checkout", "privacy", "terms")
+         "pricing", "about", "contact", "checkout", "privacy", "terms", "kamp")
 
 # hoofdmenu
 NAV = ("method", "teams", "coaching", "handbooks", "about")

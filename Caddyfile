@@ -9,6 +9,10 @@
 	@kaal host nforce-performance.nl
 	redir @kaal https://www.nforce-performance.nl{uri} permanent
 
+	# Korte link op de flyer van het off-season kamp (16 dec 2026).
+	redir /kamp /nl/kamp/ permanent
+	redir /kamp/ /nl/kamp/ permanent
+
 	root * /srv
 	encode gzip zstd
 	file_server
