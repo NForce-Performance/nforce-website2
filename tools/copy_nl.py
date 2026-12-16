@@ -17,6 +17,44 @@ Status: CONCEPT. Niets uit dit bestand gaat live zonder akkoord van Nick.
 
 NL_COPY = {
     # -------------------------------------------------------------------
+    # Off-season kamp 2027 (/nl/kamp/, Nick 10 en 16 dec 2026)
+    # -------------------------------------------------------------------
+    "nav_kamp": "Off-season kamp",
+    "kp_title": "Off-season kamp ijshockey 2027 in Tilburg | NForce",
+    "kp_desc": "Off-season kamp voor jonge ijshockeyers in Tilburg: twee blokken van vier weken in mei, juni en juli 2027. Kracht en conditie, drie keer per week.",
+    "kp_eyebrow": "Off-season kamp 2027",
+    "kp_h1": "Off-season kamp voor jonge ijshockeyers",
+    "kp_lede": "Twee blokken van vier weken, drie keer per week kracht en conditie buiten het ijs. Zo begin je voorbereid aan het volgende seizoen. Ontworpen en begeleid door Nick Bergman, performance coach van het eerste team en de prospects van Tilburg Trappers.",
+    "kp_cta": "Aanmelden",
+    "kp_blocks_h": "Twee blokken, elk met een eigen doel",
+    "kp_blocks_lede": "Alles in dit kamp is gemaakt voor ijshockey. Het verschil zit in de focus: eerst de atleet, dan het spel.",
+    "kp_blocks": (
+        ("Blok 1", "Atletische basis", "Di, wo en do · 11 mei t/m 3 juni 2027",
+         "Kracht, snelheid, springen en landen, en een conditie die een wedstrijd lang meegaat. De basis die een ijshockeyer nodig heeft."),
+        ("Blok 2", "IJshockeyspecifieke progressie", "Di, wo en do · 8 juni t/m 1 juli 2027",
+         "We bouwen verder op blok 1 en vertalen het naar het ijs: korte sprints, richtingwissels, duels en herhaalde inspanning."),
+    ),
+    "kp_what_h": "Wat je doet",
+    "kp_what": (
+        "Off-ice krachttraining, op techniek en op jouw niveau",
+        "Conditie met spel, sprints en atletische training",
+        "Drie sessies per week, vier weken per blok",
+        "Groepen op leeftijd",
+    ),
+    "kp_safe_h": "Veilig trainen",
+    "kp_safe_p": "Eerst techniek, daarna tempo en gewicht. Bij pijn stopt de speler en meldt het aan de trainer. Ouders horen vooraf hoe het kamp loopt.",
+    "kp_practical_h": "Praktisch",
+    "kp_practical": (
+        ("Voor wie", "Jonge ijshockeyers, in groepen op leeftijd"),
+        ("Blok 1", "Dinsdag, woensdag en donderdag, 11 mei t/m 3 juni 2027"),
+        ("Blok 2", "Dinsdag, woensdag en donderdag, 8 juni t/m 1 juli 2027"),
+        ("Waar", "In het ijshockeyhart van Tilburg, rond de ijsbaan"),
+        ("Prijs", "€295 per blok, €540 voor beide blokken, per speler"),
+        ("Tijden", "Volgen bij je aanmelding"),
+    ),
+    "kp_signup_h": "Aanmelden of een vraag",
+    "kp_signup_p": "Stuur een mail met de naam en het geboortejaar van de speler en welk blok je kiest, of bel of app Nick.",
+    # -------------------------------------------------------------------
     # Chrome
     # -------------------------------------------------------------------
     "brand_tagline": "Sport performance",
